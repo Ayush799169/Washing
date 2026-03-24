@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Laundry Services</title>
+    <link rel="stylesheet" href="index.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  </head>
+  <body>
+
+    <nav class="navbar">
+    <div class="logo">
+        <h1>Logo</h1> 
+      </div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+    </ul>
+
+    <div class="user-info">
+        <h2 class="user-name">User Name</h2> 
+      </div>
+</nav>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+      <div class="hero-left">
+        <h1>Revitalize Your Clothes with Expert</h1>
+        <h2>Laundry Services !</h2>
+        <p>
+          From Premium dry cleaning to swift wash & fold. We deliver care and
+          schedule a convenience. Schedule a pickup and rediscover the freshness
+          of your Clothes today !
+        </p>
+     <button class="hero-button">
+    <i class="fa-regular fa-calendar-days"></i> Book a Service Today !
+</button>
+      </div>
+
+     <!--image Section-->
+     <div class="hero-right">
+      <img src="image.png" alt="" />
+      </div>
+    </div>
+
+    <!-- ACHIEVEMENTS -->
+    <div class="achievements">
+      <div><h1>Our achievements</h1></div>
+
+      <div>
+        <h2>15+</h2>
+        Laundry Services
+      </div>
+
+      <div>
+        <h2>240+</h2>
+        Happy Customers
+      </div>
+
+      <div>
+        <h2>2+ Yrs</h2>
+        Experience
+      </div>
+    </div>
+
+   
+<div class="booking-section">
+    <div class="left-box">
+        <h3>Our Services</h3>
+        <p class="sub-text">Click On The Add To Cart Button To Add The Services To Your Cart</p>
+        
+        <div id="serviceList">
+            </div>
+        
+        <p class="info-text">ⓘ Add the items to the cart and book now</p>
+    </div>
+
+    <div class="right-box">
+        <div class="cart-container">
+            <h3>Added Items</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>S.No</th>
+                        <th>Service Name</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody id="addedTable">
+                    </tbody>
+            </table>
+            <div class="total-row">
+                <strong>Total Amount</strong>
+                <strong>₹<span id="totalAmount">0</span></strong>
+            </div>
+        </div>
+
+        <div class="booknow-box">
+            <h3>Book Now</h3>
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="" />
+            
+            <div class="input-row">
+                <div class="input-group">
+                    <label>Email ID</label>
+                    <input type="email" id="email" placeholder="" />
+                </div>
+                <div class="input-group">
+                    <label>Phone Number</label>
+                    <input type="number" id="phone" placeholder="" />
+                </div>
+            </div>
+
+            <button class="book-btn" onclick="bookNow()">Book now</button>
+            <p id="successMsg">Thank you for Booking!</p>
+        </div>
+    </div>
+</div>
+    
+    
+    <!-- Features Section -->
+    <section class="features">
+
+      <div class="feature-box">
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/810/810949.png"
+          alt=""/>
+        <h3>Premium Services</h3>
+        <p>
+          Elevate your wardrobe with our meticulous dry cleaning, ensuring
+          garments look and feel as good as new.
+        </p>
+      </div>
+
+      <div class="feature-box">
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/8948/8948153.png"alt="" />
+        <h3>Quick Support</h3>
+        <p>
+          We're committed to providing prompt solutions to ensure your
+          experience is smooth and worry-free.
+        </p>
+      </div>
+
+      <div class="feature-box">
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/1554/1554591.png" alt="" />
+        <h3>Hassle Free Delivery</h3>
+        <p>
+          Enjoy seamless service with our pickup and delivery options tailored
+          to your schedule.
+        </p>
+      </div>
+
+      <div class="feature-box">
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/9291/9291925.png"alt=""/>
+        <h3>Affordable Prices</h3>
+        <p>
+          Experience exceptional care without breaking the bank – our affordable
+          prices make laundry day stress-free.
+        </p>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+      <div class="newsletter-content">
+      <h1>Subscribe to our <br>
+        newsletter.</h1>
+      <div class="news-box">
+        <div class="input-group">
+        <input type="text" placeholder="Full name" />
+        <input type="email" placeholder="Email" />
+        </div>
+        <button>Subscribe</button>
+      </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+      <div class="footer-container">
+
+        <div class="footer-col">
+          <h2>Logo</h2>
+          <h4>About us</h4>
+          <p>Lorem ipsum dolor sit amet 
+            <br>consectetur, Sed at Congue.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Important Links</h3>
+          <p>About us</p>
+          <p>Contact us</p>
+          <p>Privacy Policy</p>
+          <p>Terms of use</p>
+          <p>Refund Policy</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <p>ayush@123.com</p>
+          <p>+91-7991683556</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Follow Us</h3>
+          <div class="icons">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="index.js"></script>
+  </body>
+</html>
